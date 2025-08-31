@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile card component</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card profile-card">
+      <div class="card__images">
+        <img
+          class="card__banner"
+          src="/images/bg-pattern-card.svg"
+          alt=""
+          loading="lazy"
+          decoding="async"
+        />
+        <img
+          class="card__avatar"
+          src="/images/Profile Photo.webp"
+          alt=""
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+      <div class="card__content">
+        <div class="card-info">
+          <h2 class="card__name">
+            Swapnil Pingale <span class="card__age">32</span>
+          </h2>
+          <p class="card__location">India</p>
+        </div>
+        <hr />
+        <div class="card__stats">
+          <div class="card__stat">
+            <span class="card__stat-count">80K</span>
+            <span class="card__stat-label">Followers</span>
+          </div>
+          <div class="card__stat">
+            <span class="card__stat-count">803K</span>
+            <span class="card__stat-label">Likes</span>
+          </div>
+          <div class="card__stat">
+            <span class="card__stat-count">1.4K</span>
+            <span class="card__stat-label">Photos</span>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
